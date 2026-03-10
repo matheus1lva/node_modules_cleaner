@@ -1,0 +1,24 @@
+{
+  "name": "node_modules_cleaner",
+  "version": "1.0.0",
+  "description": "CLI tool to find and delete node_modules, dist, and build folders",
+  "main": "bin/clean.js",
+  "bin": {
+    "clean": "bin/clean.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:41715/git/matheus1lva/node_modules_cleaner"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.7",
+    "ora": "^5.4.1"
+  }
+}
